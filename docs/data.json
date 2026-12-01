@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T20:21:55Z",
+ "updated": "2026-12-01T01:46:08Z",
  "repos": {
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
    "url": "https://github.com/muteldw/kuam-route-wx",
-   "size_kb": 2597,
-   "pushed_at": "2026-11-29T18:10:46Z",
+   "size_kb": 2609,
+   "pushed_at": "2026-11-30T21:46:29Z",
    "commits_7d": 0,
    "commits_30d": 19,
    "last_commit": {
@@ -21,85 +21,85 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 5099,
-   "actions_runs_total": 60,
+   "actions_total_sec": 5829,
+   "actions_runs_total": 63,
    "actions_fail_total": 2,
-   "actions_checked": "2026-11-29T20:21:55Z"
-  },
-  "gh-monitor": {
-   "full_name": "muteldw/gh-monitor",
-   "private": false,
-   "url": "https://github.com/muteldw/gh-monitor",
-   "size_kb": 22,
-   "pushed_at": "2026-11-29T07:03:43Z",
-   "commits_7d": 15,
-   "commits_30d": 15,
-   "last_commit": {
-    "msg": "chore: 현황 갱신 2026-11-29 07:03",
-    "at": "2026-11-29T07:03:42Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/gh-monitor/",
-    "status": "built",
-    "type": "legacy",
-    "build": "built",
-    "build_at": "2026-11-29T07:04:18Z",
-    "error": null
-   },
-   "actions_total_sec": 558,
-   "actions_runs_total": 14,
-   "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
-  },
-  "jeonse-radar": {
-   "full_name": "muteldw/jeonse-radar",
-   "private": false,
-   "url": "https://github.com/muteldw/jeonse-radar",
-   "size_kb": 30173,
-   "pushed_at": "2026-11-29T01:45:37Z",
-   "commits_7d": 8,
-   "commits_30d": 42,
-   "last_commit": {
-    "msg": "daily: 2026-11-29 실거래 갱신",
-    "at": "2026-11-29T01:45:36Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/jeonse-radar/",
-    "status": "built",
-    "build": "built",
-    "type": "workflow",
-    "build_at": "2026-11-29T01:45:57Z",
-    "error": null
-   },
-   "actions_total_sec": 36268,
-   "actions_runs_total": 146,
-   "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
   },
   "mom-english": {
    "full_name": "muteldw/mom-english",
    "private": false,
    "url": "https://github.com/muteldw/mom-english",
-   "size_kb": 67,
-   "pushed_at": "2026-11-24T14:15:21Z",
-   "commits_7d": 3,
-   "commits_30d": 6,
+   "size_kb": 88,
+   "pushed_at": "2026-11-30T10:53:29Z",
+   "commits_7d": 4,
+   "commits_30d": 9,
    "last_commit": {
-    "msg": "v1.2.2 사용 기록: 이름 입력, 접속·학습 로그, 구글 시트 수집 스크립트",
-    "at": "2026-11-24T14:15:19Z"
+    "msg": "v1.3.2 사용자 의견 보내기, 시트 feedback 탭",
+    "at": "2026-11-30T10:53:27Z"
    },
    "pages": {
     "url": "https://muteldw.github.io/mom-english/",
     "status": "built",
     "type": "legacy",
     "build": "built",
-    "build_at": "2026-11-24T14:15:44Z",
+    "build_at": "2026-11-30T10:53:49Z",
     "error": null
    },
-   "actions_total_sec": 156,
-   "actions_runs_total": 6,
+   "actions_total_sec": 231,
+   "actions_runs_total": 9,
    "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
+  },
+  "jeonse-radar": {
+   "full_name": "muteldw/jeonse-radar",
+   "private": false,
+   "url": "https://github.com/muteldw/jeonse-radar",
+   "size_kb": 31286,
+   "pushed_at": "2026-11-30T02:31:26Z",
+   "commits_7d": 10,
+   "commits_30d": 44,
+   "last_commit": {
+    "msg": "daily: 2026-11-30 실거래 갱신",
+    "at": "2026-11-30T02:31:23Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/jeonse-radar/",
+    "status": "built",
+    "build": "built",
+    "type": "workflow",
+    "build_at": "2026-11-30T02:31:46Z",
+    "error": null
+   },
+   "actions_total_sec": 37622,
+   "actions_runs_total": 152,
+   "actions_fail_total": 0,
+   "actions_checked": "2026-12-01T01:46:08Z"
+  },
+  "gh-monitor": {
+   "full_name": "muteldw/gh-monitor",
+   "private": false,
+   "url": "https://github.com/muteldw/gh-monitor",
+   "size_kb": 23,
+   "pushed_at": "2026-11-29T20:22:06Z",
+   "commits_7d": 16,
+   "commits_30d": 16,
+   "last_commit": {
+    "msg": "chore: 현황 갱신 2026-11-29 20:22",
+    "at": "2026-11-29T20:22:05Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/gh-monitor/",
+    "status": "built",
+    "type": "legacy",
+    "build": "built",
+    "build_at": "2026-11-29T20:22:38Z",
+    "error": null
+   },
+   "actions_total_sec": 613,
+   "actions_runs_total": 16,
+   "actions_fail_total": 1,
+   "actions_checked": "2026-12-01T01:46:08Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -124,7 +124,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -146,7 +146,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -161,7 +161,7 @@
    "actions_total_sec": 155,
    "actions_runs_total": 10,
    "actions_fail_total": 10,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -176,7 +176,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -191,7 +191,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-11-29T20:21:55Z"
+   "actions_checked": "2026-12-01T01:46:08Z"
   }
  },
  "history": [
@@ -219,6 +219,11 @@
    "date": "2026-11-29",
    "size_kb": 36187,
    "actions_min": 705.4
+  },
+  {
+   "date": "2026-12-01",
+   "size_kb": 37334,
+   "actions_min": 742.3
   }
  ]
 }
