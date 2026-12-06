@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T07:10:23Z",
+ "updated": "2026-12-06T20:19:03Z",
  "repos": {
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
    "url": "https://github.com/muteldw/kuam-route-wx",
    "size_kb": 2584,
-   "pushed_at": "2026-12-06T02:48:03Z",
+   "pushed_at": "2026-12-06T19:15:50Z",
    "commits_7d": 0,
    "commits_30d": 19,
    "last_commit": {
@@ -21,10 +21,35 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 8227,
-   "actions_runs_total": 73,
+   "actions_total_sec": 8801,
+   "actions_runs_total": 75,
    "actions_fail_total": 2,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
+  },
+  "gh-monitor": {
+   "full_name": "muteldw/gh-monitor",
+   "private": false,
+   "url": "https://github.com/muteldw/gh-monitor",
+   "size_kb": 29,
+   "pushed_at": "2026-12-06T07:10:31Z",
+   "commits_7d": 9,
+   "commits_30d": 24,
+   "last_commit": {
+    "msg": "chore: 현황 갱신 2026-12-06 07:10",
+    "at": "2026-12-06T07:10:30Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/gh-monitor/",
+    "status": "built",
+    "type": "legacy",
+    "build": "built",
+    "build_at": "2026-12-06T07:11:12Z",
+    "error": null
+   },
+   "actions_total_sec": 930,
+   "actions_runs_total": 24,
+   "actions_fail_total": 1,
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "jeonse-radar": {
    "full_name": "muteldw/jeonse-radar",
@@ -46,35 +71,10 @@
     "build_at": "2026-12-06T02:06:19Z",
     "error": null
    },
-   "actions_total_sec": 41833,
-   "actions_runs_total": 167,
+   "actions_total_sec": 41846,
+   "actions_runs_total": 168,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T07:10:23Z"
-  },
-  "gh-monitor": {
-   "full_name": "muteldw/gh-monitor",
-   "private": false,
-   "url": "https://github.com/muteldw/gh-monitor",
-   "size_kb": 28,
-   "pushed_at": "2026-12-05T20:18:33Z",
-   "commits_7d": 8,
-   "commits_30d": 23,
-   "last_commit": {
-    "msg": "chore: 현황 갱신 2026-12-05 20:18",
-    "at": "2026-12-05T20:18:32Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/gh-monitor/",
-    "status": "built",
-    "type": "legacy",
-    "build": "built",
-    "build_at": "2026-12-05T20:19:04Z",
-    "error": null
-   },
-   "actions_total_sec": 886,
-   "actions_runs_total": 23,
-   "actions_fail_total": 1,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "mom-english": {
    "full_name": "muteldw/mom-english",
@@ -99,7 +99,7 @@
    "actions_total_sec": 231,
    "actions_runs_total": 9,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -124,7 +124,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -146,7 +146,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -161,7 +161,7 @@
    "actions_total_sec": 181,
    "actions_runs_total": 12,
    "actions_fail_total": 12,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -176,7 +176,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -191,7 +191,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T07:10:23Z"
+   "actions_checked": "2026-12-06T20:19:03Z"
   }
  },
  "history": [
@@ -247,8 +247,8 @@
   },
   {
    "date": "2026-12-06",
-   "size_kb": 54883,
-   "actions_min": 857.5
+   "size_kb": 54884,
+   "actions_min": 868.0
   }
  ]
 }
