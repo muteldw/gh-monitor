@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-06T20:19:03Z",
+ "updated": "2026-12-07T07:46:38Z",
  "repos": {
+  "jeonse-radar": {
+   "full_name": "muteldw/jeonse-radar",
+   "private": false,
+   "url": "https://github.com/muteldw/jeonse-radar",
+   "size_kb": 36094,
+   "pushed_at": "2026-12-07T02:24:44Z",
+   "commits_7d": 8,
+   "commits_30d": 38,
+   "last_commit": {
+    "msg": "daily: 2026-12-07 실거래 갱신",
+    "at": "2026-12-07T02:24:41Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/jeonse-radar/",
+    "status": "built",
+    "build": "built",
+    "type": "workflow",
+    "build_at": "2026-12-07T02:25:00Z",
+    "error": null
+   },
+   "actions_total_sec": 42839,
+   "actions_runs_total": 172,
+   "actions_fail_total": 0,
+   "actions_checked": "2026-12-07T07:46:38Z"
+  },
+  "mom-english": {
+   "full_name": "muteldw/mom-english",
+   "private": false,
+   "url": "https://github.com/muteldw/mom-english",
+   "size_kb": 98,
+   "pushed_at": "2026-12-06T21:52:10Z",
+   "commits_7d": 3,
+   "commits_30d": 10,
+   "last_commit": {
+    "msg": "v1.4.0 4주차 새 문장 100개",
+    "at": "2026-12-06T21:52:08Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/mom-english/",
+    "status": "built",
+    "type": "legacy",
+    "build": "built",
+    "build_at": "2026-12-06T21:52:32Z",
+    "error": null
+   },
+   "actions_total_sec": 258,
+   "actions_runs_total": 10,
+   "actions_fail_total": 0,
+   "actions_checked": "2026-12-07T07:46:38Z"
+  },
+  "gh-monitor": {
+   "full_name": "muteldw/gh-monitor",
+   "private": false,
+   "url": "https://github.com/muteldw/gh-monitor",
+   "size_kb": 30,
+   "pushed_at": "2026-12-06T20:19:14Z",
+   "commits_7d": 9,
+   "commits_30d": 25,
+   "last_commit": {
+    "msg": "chore: 현황 갱신 2026-12-06 20:19",
+    "at": "2026-12-06T20:19:12Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/gh-monitor/",
+    "status": "built",
+    "type": "legacy",
+    "build": "built",
+    "build_at": "2026-12-06T20:19:43Z",
+    "error": null
+   },
+   "actions_total_sec": 964,
+   "actions_runs_total": 25,
+   "actions_fail_total": 1,
+   "actions_checked": "2026-12-07T07:46:38Z"
+  },
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
@@ -21,85 +96,10 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 8801,
-   "actions_runs_total": 75,
+   "actions_total_sec": 9719,
+   "actions_runs_total": 76,
    "actions_fail_total": 2,
-   "actions_checked": "2026-12-06T20:19:03Z"
-  },
-  "gh-monitor": {
-   "full_name": "muteldw/gh-monitor",
-   "private": false,
-   "url": "https://github.com/muteldw/gh-monitor",
-   "size_kb": 29,
-   "pushed_at": "2026-12-06T07:10:31Z",
-   "commits_7d": 9,
-   "commits_30d": 24,
-   "last_commit": {
-    "msg": "chore: 현황 갱신 2026-12-06 07:10",
-    "at": "2026-12-06T07:10:30Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/gh-monitor/",
-    "status": "built",
-    "type": "legacy",
-    "build": "built",
-    "build_at": "2026-12-06T07:11:12Z",
-    "error": null
-   },
-   "actions_total_sec": 930,
-   "actions_runs_total": 24,
-   "actions_fail_total": 1,
-   "actions_checked": "2026-12-06T20:19:03Z"
-  },
-  "jeonse-radar": {
-   "full_name": "muteldw/jeonse-radar",
-   "private": false,
-   "url": "https://github.com/muteldw/jeonse-radar",
-   "size_kb": 48855,
-   "pushed_at": "2026-12-06T02:06:01Z",
-   "commits_7d": 10,
-   "commits_30d": 37,
-   "last_commit": {
-    "msg": "daily: 2026-12-06 실거래 갱신",
-    "at": "2026-12-06T02:05:58Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/jeonse-radar/",
-    "status": "built",
-    "build": "built",
-    "type": "workflow",
-    "build_at": "2026-12-06T02:06:19Z",
-    "error": null
-   },
-   "actions_total_sec": 41846,
-   "actions_runs_total": 168,
-   "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T20:19:03Z"
-  },
-  "mom-english": {
-   "full_name": "muteldw/mom-english",
-   "private": false,
-   "url": "https://github.com/muteldw/mom-english",
-   "size_kb": 88,
-   "pushed_at": "2026-11-30T10:53:29Z",
-   "commits_7d": 3,
-   "commits_30d": 9,
-   "last_commit": {
-    "msg": "v1.3.2 사용자 의견 보내기, 시트 feedback 탭",
-    "at": "2026-11-30T10:53:27Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/mom-english/",
-    "status": "built",
-    "type": "legacy",
-    "build": "built",
-    "build_at": "2026-11-30T10:53:49Z",
-    "error": null
-   },
-   "actions_total_sec": 231,
-   "actions_runs_total": 9,
-   "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T20:19:03Z"
+   "actions_checked": "2026-12-07T07:46:38Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -124,7 +124,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T20:19:03Z"
+   "actions_checked": "2026-12-07T07:46:38Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -146,7 +146,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T20:19:03Z"
+   "actions_checked": "2026-12-07T07:46:38Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -161,7 +161,7 @@
    "actions_total_sec": 181,
    "actions_runs_total": 12,
    "actions_fail_total": 12,
-   "actions_checked": "2026-12-06T20:19:03Z"
+   "actions_checked": "2026-12-07T07:46:38Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -176,7 +176,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T20:19:03Z"
+   "actions_checked": "2026-12-07T07:46:38Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -191,7 +191,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-06T20:19:03Z"
+   "actions_checked": "2026-12-07T07:46:38Z"
   }
  },
  "history": [
@@ -249,6 +249,11 @@
    "date": "2026-12-06",
    "size_kb": 54884,
    "actions_min": 868.0
+  },
+  {
+   "date": "2026-12-07",
+   "size_kb": 42134,
+   "actions_min": 900.8
   }
  ]
 }
