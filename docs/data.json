@@ -1,37 +1,12 @@
 {
- "updated": "2026-12-19T04:53:02Z",
+ "updated": "2026-12-19T11:49:57Z",
  "repos": {
-  "jeonse-radar": {
-   "full_name": "muteldw/jeonse-radar",
-   "private": false,
-   "url": "https://github.com/muteldw/jeonse-radar",
-   "size_kb": 37133,
-   "pushed_at": "2026-12-19T02:14:47Z",
-   "commits_7d": 9,
-   "commits_30d": 36,
-   "last_commit": {
-    "msg": "daily: 2026-12-19 실거래 갱신",
-    "at": "2026-12-19T02:14:45Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/jeonse-radar/",
-    "status": "built",
-    "build": "built",
-    "type": "workflow",
-    "build_at": "2026-12-19T02:15:07Z",
-    "error": null
-   },
-   "actions_total_sec": 94909,
-   "actions_runs_total": 207,
-   "actions_fail_total": 0,
-   "actions_checked": "2026-12-19T04:53:02Z"
-  },
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
    "url": "https://github.com/muteldw/kuam-route-wx",
    "size_kb": 2608,
-   "pushed_at": "2026-12-19T01:44:38Z",
+   "pushed_at": "2026-12-19T07:08:38Z",
    "commits_7d": 0,
    "commits_30d": 8,
    "last_commit": {
@@ -46,35 +21,60 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 15858,
-   "actions_runs_total": 104,
+   "actions_total_sec": 16178,
+   "actions_runs_total": 105,
    "actions_fail_total": 2,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "gh-monitor": {
    "full_name": "muteldw/gh-monitor",
    "private": false,
    "url": "https://github.com/muteldw/gh-monitor",
-   "size_kb": 45,
-   "pushed_at": "2026-12-18T21:50:21Z",
+   "size_kb": 46,
+   "pushed_at": "2026-12-19T04:53:11Z",
    "commits_7d": 13,
-   "commits_30d": 45,
+   "commits_30d": 46,
    "last_commit": {
-    "msg": "chore: 현황 갱신 2026-12-18 21:50",
-    "at": "2026-12-18T21:50:20Z"
+    "msg": "chore: 현황 갱신 2026-12-19 04:53",
+    "at": "2026-12-19T04:53:10Z"
    },
    "pages": {
     "url": "https://muteldw.github.io/gh-monitor/",
     "status": "built",
     "type": "legacy",
     "build": "built",
-    "build_at": "2026-12-18T21:51:02Z",
+    "build_at": "2026-12-19T04:53:56Z",
     "error": null
    },
-   "actions_total_sec": 1796,
-   "actions_runs_total": 45,
+   "actions_total_sec": 1846,
+   "actions_runs_total": 46,
    "actions_fail_total": 1,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
+  },
+  "jeonse-radar": {
+   "full_name": "muteldw/jeonse-radar",
+   "private": false,
+   "url": "https://github.com/muteldw/jeonse-radar",
+   "size_kb": 37133,
+   "pushed_at": "2026-12-19T02:14:47Z",
+   "commits_7d": 8,
+   "commits_30d": 36,
+   "last_commit": {
+    "msg": "daily: 2026-12-19 실거래 갱신",
+    "at": "2026-12-19T02:14:45Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/jeonse-radar/",
+    "status": "built",
+    "build": "built",
+    "type": "workflow",
+    "build_at": "2026-12-19T02:15:07Z",
+    "error": null
+   },
+   "actions_total_sec": 94928,
+   "actions_runs_total": 208,
+   "actions_fail_total": 0,
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -92,7 +92,7 @@
    "actions_total_sec": 255,
    "actions_runs_total": 17,
    "actions_fail_total": 15,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "mom-english": {
    "full_name": "muteldw/mom-english",
@@ -117,7 +117,7 @@
    "actions_total_sec": 340,
    "actions_runs_total": 13,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -139,7 +139,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -161,7 +161,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -176,7 +176,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -191,7 +191,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-19T04:53:02Z"
+   "actions_checked": "2026-12-19T11:49:57Z"
   }
  },
  "history": [
@@ -312,8 +312,8 @@
   },
   {
    "date": "2026-12-19",
-   "size_kb": 43268,
-   "actions_min": 1887.5
+   "size_kb": 43269,
+   "actions_min": 1893.9
   }
  ]
 }
