@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T04:42:04Z",
+ "updated": "2026-12-20T11:56:06Z",
  "repos": {
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
    "url": "https://github.com/muteldw/kuam-route-wx",
    "size_kb": 2608,
-   "pushed_at": "2026-12-20T02:22:46Z",
+   "pushed_at": "2026-12-20T08:41:16Z",
    "commits_7d": 0,
    "commits_30d": 1,
    "last_commit": {
@@ -21,10 +21,35 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 17213,
-   "actions_runs_total": 110,
+   "actions_total_sec": 17369,
+   "actions_runs_total": 111,
    "actions_fail_total": 2,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
+  },
+  "gh-monitor": {
+   "full_name": "muteldw/gh-monitor",
+   "private": false,
+   "url": "https://github.com/muteldw/gh-monitor",
+   "size_kb": 44,
+   "pushed_at": "2026-12-20T04:42:18Z",
+   "commits_7d": 16,
+   "commits_30d": 50,
+   "last_commit": {
+    "msg": "chore: 현황 갱신 2026-12-20 04:42",
+    "at": "2026-12-20T04:42:17Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/gh-monitor/",
+    "status": "built",
+    "type": "legacy",
+    "build": "built",
+    "build_at": "2026-12-20T04:43:03Z",
+    "error": null
+   },
+   "actions_total_sec": 2040,
+   "actions_runs_total": 50,
+   "actions_fail_total": 1,
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "jeonse-radar": {
    "full_name": "muteldw/jeonse-radar",
@@ -32,7 +57,7 @@
    "url": "https://github.com/muteldw/jeonse-radar",
    "size_kb": 38219,
    "pushed_at": "2026-12-20T00:22:57Z",
-   "commits_7d": 9,
+   "commits_7d": 8,
    "commits_30d": 36,
    "last_commit": {
     "msg": "daily: 2026-12-20 실거래 갱신",
@@ -46,35 +71,10 @@
     "build_at": "2026-12-20T00:23:33Z",
     "error": null
    },
-   "actions_total_sec": 99805,
-   "actions_runs_total": 212,
+   "actions_total_sec": 99841,
+   "actions_runs_total": 214,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-20T04:42:04Z"
-  },
-  "gh-monitor": {
-   "full_name": "muteldw/gh-monitor",
-   "private": false,
-   "url": "https://github.com/muteldw/gh-monitor",
-   "size_kb": 48,
-   "pushed_at": "2026-12-19T21:08:58Z",
-   "commits_7d": 15,
-   "commits_30d": 49,
-   "last_commit": {
-    "msg": "chore: 현황 갱신 2026-12-19 21:08",
-    "at": "2026-12-19T21:08:57Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/gh-monitor/",
-    "status": "built",
-    "type": "legacy",
-    "build": "built",
-    "build_at": "2026-12-19T21:09:37Z",
-    "error": null
-   },
-   "actions_total_sec": 1990,
-   "actions_runs_total": 49,
-   "actions_fail_total": 1,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -92,7 +92,7 @@
    "actions_total_sec": 255,
    "actions_runs_total": 17,
    "actions_fail_total": 15,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "mom-english": {
    "full_name": "muteldw/mom-english",
@@ -117,7 +117,7 @@
    "actions_total_sec": 340,
    "actions_runs_total": 13,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -139,7 +139,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -161,7 +161,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -176,7 +176,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -191,7 +191,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-20T04:42:04Z"
+   "actions_checked": "2026-12-20T11:56:06Z"
   }
  },
  "history": [
@@ -317,8 +317,8 @@
   },
   {
    "date": "2026-12-20",
-   "size_kb": 44357,
-   "actions_min": 1994.9
+   "size_kb": 44353,
+   "actions_min": 1998.9
   }
  ]
 }
