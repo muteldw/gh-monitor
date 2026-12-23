@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T13:32:37Z",
+ "updated": "2026-12-23T22:47:03Z",
  "repos": {
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
    "url": "https://github.com/muteldw/kuam-route-wx",
    "size_kb": 2608,
-   "pushed_at": "2026-12-23T11:26:43Z",
+   "pushed_at": "2026-12-23T18:11:06Z",
    "commits_7d": 0,
    "commits_30d": 0,
    "last_commit": null,
@@ -18,35 +18,35 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 20823,
-   "actions_runs_total": 124,
+   "actions_total_sec": 21184,
+   "actions_runs_total": 125,
    "actions_fail_total": 2,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "gh-monitor": {
    "full_name": "muteldw/gh-monitor",
    "private": false,
    "url": "https://github.com/muteldw/gh-monitor",
-   "size_kb": 50,
-   "pushed_at": "2026-12-23T05:47:11Z",
+   "size_kb": 51,
+   "pushed_at": "2026-12-23T13:32:46Z",
    "commits_7d": 21,
-   "commits_30d": 59,
+   "commits_30d": 60,
    "last_commit": {
-    "msg": "chore: 현황 갱신 2026-12-23 05:47",
-    "at": "2026-12-23T05:47:10Z"
+    "msg": "chore: 현황 갱신 2026-12-23 13:32",
+    "at": "2026-12-23T13:32:45Z"
    },
    "pages": {
     "url": "https://muteldw.github.io/gh-monitor/",
     "status": "built",
     "type": "legacy",
     "build": "built",
-    "build_at": "2026-12-23T05:47:54Z",
+    "build_at": "2026-12-23T13:33:33Z",
     "error": null
    },
-   "actions_total_sec": 2526,
-   "actions_runs_total": 59,
+   "actions_total_sec": 2575,
+   "actions_runs_total": 60,
    "actions_fail_total": 1,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "jeonse-radar": {
    "full_name": "muteldw/jeonse-radar",
@@ -55,7 +55,7 @@
    "size_kb": 43415,
    "pushed_at": "2026-12-23T01:35:07Z",
    "commits_7d": 7,
-   "commits_30d": 36,
+   "commits_30d": 35,
    "last_commit": {
     "msg": "daily: 2026-12-23 실거래 갱신",
     "at": "2026-12-23T01:35:03Z"
@@ -68,10 +68,10 @@
     "build_at": "2026-12-23T01:35:31Z",
     "error": null
    },
-   "actions_total_sec": 112731,
-   "actions_runs_total": 226,
+   "actions_total_sec": 112752,
+   "actions_runs_total": 227,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "mom-english": {
    "full_name": "muteldw/mom-english",
@@ -96,7 +96,7 @@
    "actions_total_sec": 372,
    "actions_runs_total": 14,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -114,7 +114,7 @@
    "actions_total_sec": 272,
    "actions_runs_total": 18,
    "actions_fail_total": 15,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -136,7 +136,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -158,7 +158,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -173,7 +173,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -188,7 +188,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-23T13:32:37Z"
+   "actions_checked": "2026-12-23T22:47:03Z"
   }
  },
  "history": [
@@ -329,8 +329,8 @@
   },
   {
    "date": "2026-12-23",
-   "size_kb": 49570,
-   "actions_min": 2280.2
+   "size_kb": 49571,
+   "actions_min": 2287.4
   }
  ]
 }
