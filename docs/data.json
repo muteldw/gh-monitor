@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-27T12:59:19Z",
+ "updated": "2026-12-27T22:03:15Z",
  "repos": {
+  "mom-english": {
+   "full_name": "muteldw/mom-english",
+   "private": false,
+   "url": "https://github.com/muteldw/mom-english",
+   "size_kb": 159,
+   "pushed_at": "2026-12-27T21:51:18Z",
+   "commits_7d": 1,
+   "commits_30d": 9,
+   "last_commit": {
+    "msg": "v1.7.0 7주차 새 문장 100개",
+    "at": "2026-12-27T21:51:17Z"
+   },
+   "pages": {
+    "url": "https://muteldw.github.io/mom-english/",
+    "status": "built",
+    "type": "legacy",
+    "build": "built",
+    "build_at": "2026-12-27T21:51:48Z",
+    "error": null
+   },
+   "actions_total_sec": 404,
+   "actions_runs_total": 15,
+   "actions_fail_total": 0,
+   "actions_checked": "2026-12-27T22:03:15Z"
+  },
   "kuam-route-wx": {
    "full_name": "muteldw/kuam-route-wx",
    "private": false,
    "url": "https://github.com/muteldw/kuam-route-wx",
-   "size_kb": 2609,
-   "pushed_at": "2026-12-27T09:17:45Z",
+   "size_kb": 2608,
+   "pushed_at": "2026-12-27T20:57:44Z",
    "commits_7d": 0,
    "commits_30d": 0,
    "last_commit": null,
@@ -18,35 +43,35 @@
     "build_at": "2026-11-22T11:02:59Z",
     "error": null
    },
-   "actions_total_sec": 26169,
-   "actions_runs_total": 141,
+   "actions_total_sec": 26716,
+   "actions_runs_total": 143,
    "actions_fail_total": 2,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "gh-monitor": {
    "full_name": "muteldw/gh-monitor",
    "private": false,
    "url": "https://github.com/muteldw/gh-monitor",
    "size_kb": 59,
-   "pushed_at": "2026-12-27T05:27:15Z",
-   "commits_7d": 20,
+   "pushed_at": "2026-12-27T12:59:31Z",
+   "commits_7d": 19,
    "commits_30d": 60,
    "last_commit": {
-    "msg": "chore: 현황 갱신 2026-12-27 05:27",
-    "at": "2026-12-27T05:27:15Z"
+    "msg": "chore: 현황 갱신 2026-12-27 12:59",
+    "at": "2026-12-27T12:59:30Z"
    },
    "pages": {
     "url": "https://muteldw.github.io/gh-monitor/",
     "status": "built",
     "type": "legacy",
     "build": "built",
-    "build_at": "2026-12-27T05:27:59Z",
+    "build_at": "2026-12-27T13:00:18Z",
     "error": null
    },
-   "actions_total_sec": 3137,
-   "actions_runs_total": 71,
+   "actions_total_sec": 3189,
+   "actions_runs_total": 72,
    "actions_fail_total": 1,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "jeonse-radar": {
    "full_name": "muteldw/jeonse-radar",
@@ -68,35 +93,10 @@
     "build_at": "2026-12-27T00:59:15Z",
     "error": null
    },
-   "actions_total_sec": 131760,
-   "actions_runs_total": 242,
+   "actions_total_sec": 131777,
+   "actions_runs_total": 243,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-27T12:59:19Z"
-  },
-  "mom-english": {
-   "full_name": "muteldw/mom-english",
-   "private": false,
-   "url": "https://github.com/muteldw/mom-english",
-   "size_kb": 159,
-   "pushed_at": "2026-12-20T21:51:21Z",
-   "commits_7d": 1,
-   "commits_30d": 8,
-   "last_commit": {
-    "msg": "v1.6.0 6주차 새 문장 100개",
-    "at": "2026-12-20T21:51:19Z"
-   },
-   "pages": {
-    "url": "https://muteldw.github.io/mom-english/",
-    "status": "built",
-    "type": "legacy",
-    "build": "built",
-    "build_at": "2026-12-20T21:51:49Z",
-    "error": null
-   },
-   "actions_total_sec": 372,
-   "actions_runs_total": 14,
-   "actions_fail_total": 0,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "coex-event-alerts": {
    "full_name": "muteldw/coex-event-alerts",
@@ -114,7 +114,7 @@
    "actions_total_sec": 293,
    "actions_runs_total": 19,
    "actions_fail_total": 15,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "uam-wind-service": {
    "full_name": "muteldw/uam-wind-service",
@@ -136,7 +136,7 @@
    "actions_total_sec": 89,
    "actions_runs_total": 2,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "empco-dashboard": {
    "full_name": "muteldw/empco-dashboard",
@@ -158,7 +158,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "realestate-ml": {
    "full_name": "muteldw/realestate-ml",
@@ -173,7 +173,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   },
   "frozen": {
    "full_name": "muteldw/frozen",
@@ -188,7 +188,7 @@
    "actions_total_sec": 0,
    "actions_runs_total": 0,
    "actions_fail_total": 0,
-   "actions_checked": "2026-12-27T12:59:19Z"
+   "actions_checked": "2026-12-27T22:03:15Z"
   }
  },
  "history": [
@@ -349,8 +349,8 @@
   },
   {
    "date": "2026-12-27",
-   "size_kb": 53599,
-   "actions_min": 2697.0
+   "size_kb": 53598,
+   "actions_min": 2707.8
   }
  ]
 }
